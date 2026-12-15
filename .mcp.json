@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seametric": {
+      "type": "http",
+      "url": "https://seametric.io/mcp"
+    }
+  }
+}
