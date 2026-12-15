@@ -57,7 +57,7 @@ then authorize.
 
 ```
 /plugin marketplace add seametric/seametric
-/plugin install seametric@seametric
+/plugin install seametric-mobile-analytics@seametric
 ```
 
 **ChatGPT and other MCP clients:** add `https://seametric.io/mcp` as a remote MCP server. The client opens the same

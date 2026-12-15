@@ -1,5 +1,5 @@
 {
-  "name": "seametric",
+  "name": "seametric-mobile-analytics",
   "version": "0.5.0",
   "description": "Ask Claude about your mobile apps and games: Firebase/GA4 users and revenue, AdMob ad earnings, RevenueCat subscriptions, Google Play crash rates, and Google Ads, Meta, TikTok and Snapchat ad spend. Read-only: Seametric never changes campaigns, budgets, apps or store listings.",
   "author": {
