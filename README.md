@@ -27,6 +27,8 @@ language. **Read-only:** Seametric never changes campaigns, budgets, apps or sto
 | **Firebase / Google Analytics 4** | Daily and monthly active users, new users, sessions, events, revenue; live users in the last 30 and 5 minutes |
 | **AdMob** | Estimated earnings, ad requests, matched requests, impressions, clicks, eCPM and fill rate per app |
 | **RevenueCat** | MRR, revenue, active subscriptions, trials and new customers |
+| **Adapty** | Revenue, proceeds and net revenue, MRR, ARR, active and new subscriptions and trials, cancellations, refunds and installs, in USD |
+| **App Store Connect** | Daily first downloads, redownloads, in-app purchase and subscription units, and proceeds per currency, per app |
 | **Google Play Console** | Android vitals: crash rate and ANR rate |
 | **Google Ads** | Spend, clicks, impressions, CPC and CPM by campaign and day |
 | **Meta Ads** (Facebook, Instagram) | Spend, clicks, impressions, CPC and CPM by campaign and day |
@@ -85,6 +87,8 @@ Every tool is read-only (`readOnlyHint: true`).
 | `google_play_read` | Google Play Android vitals: crash and ANR rates |
 | `admob_read` | AdMob earnings, requests, impressions, clicks, eCPM and fill rate |
 | `revenuecat_read` | RevenueCat subscriptions, trials, MRR and revenue |
+| `adapty_read` | Adapty revenue, MRR, ARR, subscriptions, trials, refunds and installs (USD) |
+| `app_store_connect_read` | App Store downloads, in-app purchase and subscription units, and proceeds per currency, per app |
 | `google_ads_read` | Google Ads campaign spend, clicks and impressions by day |
 | `meta_ads_read` | Meta Ads campaign spend, clicks and impressions by day |
 | `tiktok_ads_read` | TikTok Ads campaign spend, clicks and impressions by day |
